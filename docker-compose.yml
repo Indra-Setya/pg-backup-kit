@@ -1,0 +1,9 @@
+services:
+  db-backup:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./backups:/backups
+    restart: "no"
+    mem_limit: 256m
